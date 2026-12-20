@@ -1,0 +1,25 @@
+[project]
+name = "turtle-app"
+version = "0.1.0"
+description = "Local mock interview platform"
+authors = [
+    { name = "kapilkumar-github" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.3",
+    "faster-whisper>=1.2.1",
+    "kokoro-onnx>=0.6.1",
+    "numpy>=2.5.5",
+    "onnxruntime<1.24",
+    "pypdf>=7.4.1",
+    "python-multipart>=0.0.36",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[project.scripts]
+turtle = "turtle_app.app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
