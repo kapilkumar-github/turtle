@@ -248,3 +248,7 @@ data/                       local database (git-ignored)
 - Captions for the interviewer use word timings estimated from character counts, not aligned to the audio.
 - The agent is called stateless with the full transcript each turn, so long interviews make slightly slower turns.
 - Claude Code is called with `--setting-sources project` and no tools, so your personal hooks, plugins and MCP servers don't affect the interviewer.
+
+## License
+
+[MIT](LICENSE). The downloaded models have their own licenses: Kokoro (Apache 2.0), Whisper (MIT) and Silero VAD (MIT).
